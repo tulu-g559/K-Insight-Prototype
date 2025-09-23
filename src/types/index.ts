@@ -6,10 +6,11 @@ export interface User {
   email: string;
   avatarUrl?: string;
   role: UserRole;
+  department?: Department;
 }
 
 export type Urgency = 'High' | 'Medium' | 'Low';
-export type Department = 'HR' | 'Engineering' | 'Finance' | 'Legal' | 'Marketing';
+export type Department = 'HR' | 'Engineering' | 'Finance' | 'Legal' | 'Marketing' | 'Procurement' | 'Operations' | 'Admin';
 
 export interface Document {
   id: string;

@@ -2,13 +2,13 @@
 
 import React, {createContext, useState, useEffect, ReactNode} from 'react';
 import {useRouter} from 'next/navigation';
-import type {User} from '@/types';
+import type {User, Department} from '@/types';
 import {MOCK_USERS} from '@/lib/mock-data';
 
 interface AuthContextType {
   user: User | null;
   loading: boolean;
-  login: (email: string, role: User['role']) => void;
+  login: (email: string, role: User['role'], department?: Department) => void;
   logout: () => void;
 }
 
@@ -34,16 +34,20 @@ export function AuthProvider({children}: {children: ReactNode}) {
     }
   }, []);
 
-  const login = (email: string, role: User['role']) => {
+  const login = (email: string, role: User['role'], department?: Department) => {
     setLoading(true);
     // Simulate finding user. In a real app, this would be a Firebase call.
-    const foundUser = MOCK_USERS.find(
+    let foundUser = MOCK_USERS.find(
       (u) => u.email === email && u.role === role
     ) || {
       ...MOCK_USERS[0],
       email: email,
       role: role,
     };
+
+    if (role === 'Department User' && department) {
+        foundUser = { ...foundUser, department };
+    }
     
     localStorage.setItem('k-sight-user', JSON.stringify(foundUser));
     setUser(foundUser);

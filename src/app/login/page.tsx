@@ -84,6 +84,24 @@ export default function LoginPage() {
               </Select>
                <p className="text-xs text-muted-foreground pt-1">Select a role to preview its dashboard.</p>
             </div>
+            {role === 'Department User' && (
+              <div className="space-y-2">
+                <Label htmlFor="department">Department</Label>
+                <Select defaultValue="Engineering">
+                  <SelectTrigger id="department">
+                    <SelectValue placeholder="Select a department" />
+                  </SelectTrigger>
+                  <SelectContent>
+                    <SelectItem value="Engineering">Engineering</SelectItem>
+                    <SelectItem value="Procurement">Procurement</SelectItem>
+                    <SelectItem value="HR">HR</SelectItem>
+                    <SelectItem value="Finance">Finance</SelectItem>
+                    <SelectItem value="Operations">Operations</SelectItem>
+                    <SelectItem value="Admin">Admin</SelectItem>
+                  </SelectContent>
+                </Select>
+              </div>
+            )}
             <Button type="submit" className="w-full">
               <LogIn className="mr-2" />
               Sign In
