@@ -21,7 +21,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from '@/components/ui/select';
-import {UserRole} from '@/types';
+import {UserRole, Department} from '@/types';
 import {Eye, LogIn} from 'lucide-react';
 
 const GoogleIcon = (props: React.SVGProps<SVGSVGElement>) => (
@@ -32,6 +32,9 @@ const GoogleIcon = (props: React.SVGProps<SVGSVGElement>) => (
         <path fill="#1976D2" d="M43.611 20.083H24v8h11.303c-.792 2.447-2.275 4.485-4.244 5.996l6.522 5.025C42.475 36.333 44 30.561 44 24c0-1.341-.138-2.65-.389-3.917z" />
     </svg>
 )
+
+const DEPARTMENTS: Department[] = ["Engineering", "Procurement", "HR", "Finance", "Operations", "Admin"];
+
 
 export default function LoginPage() {
   const {login} = useAuth();
@@ -92,12 +95,9 @@ export default function LoginPage() {
                     <SelectValue placeholder="Select a department" />
                   </SelectTrigger>
                   <SelectContent>
-                    <SelectItem value="Engineering">Engineering</SelectItem>
-                    <SelectItem value="Procurement">Procurement</SelectItem>
-                    <SelectItem value="HR">HR</SelectItem>
-                    <SelectItem value="Finance">Finance</SelectItem>
-                    <SelectItem value="Operations">Operations</SelectItem>
-                    <SelectItem value="Admin">Admin</SelectItem>
+                    {DEPARTMENTS.map(dep => (
+                      <SelectItem key={dep} value={dep}>{dep}</SelectItem>
+                    ))}
                   </SelectContent>
                 </Select>
               </div>
