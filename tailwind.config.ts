@@ -15,7 +15,7 @@ export default {
         sans: ["var(--font-inter)", ...fontFamily.sans],
       },
       colors: {
-        background: 'hsl(var(--background))',
+        background: 'transparent',
         foreground: 'hsl(var(--foreground))',
         card: {
           DEFAULT: 'hsl(var(--card))',
