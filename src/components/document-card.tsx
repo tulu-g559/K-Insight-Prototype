@@ -56,7 +56,7 @@ export function DocumentCard({document}: {document: Document}) {
             <FileText className="h-4 w-4" />
             Summary
           </h4>
-          <p className="text-sm text-muted-foreground line-clamp-3">
+          <p className="text-sm text-muted-foreground line-clamp-4">
             {document.summary}
           </p>
         </div>
@@ -78,7 +78,7 @@ export function DocumentCard({document}: {document: Document}) {
           </ul>
         </div>
       </CardContent>
-      <CardFooter className="flex justify-start gap-1">
+      <CardFooter className="flex flex-wrap justify-start gap-1">
         <Button variant="ghost" size="sm">
           <CheckCircle />
           Approve

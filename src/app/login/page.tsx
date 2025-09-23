@@ -50,7 +50,7 @@ export default function LoginPage() {
             <div className="flex justify-center items-center mb-4">
                 <Eye className="h-10 w-10 text-primary" />
             </div>
-          <CardTitle className="text-2xl font-bold tracking-tight">Welcome to K-Sight</CardTitle>
+          <CardTitle className="text-2xl font-bold tracking-tight">Welcome to K-Insight</CardTitle>
           <CardDescription>Sign in to your document intelligence hub</CardDescription>
         </CardHeader>
         <CardContent>

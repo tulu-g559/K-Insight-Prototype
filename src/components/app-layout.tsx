@@ -49,8 +49,8 @@ export function AppLayout({children}: {children: React.ReactNode}) {
           <div className="flex items-center gap-2 p-2">
             <Eye className="size-8 text-primary" />
             <div className="flex flex-col">
-              <h2 className="text-lg font-semibold tracking-tight text-sidebar-foreground">
-                K-Sight
+              <h2 className="text-xl font-semibold tracking-tight text-sidebar-foreground transition-colors hover:text-primary">
+                K-Insight
               </h2>
             </div>
           </div>

@@ -23,7 +23,7 @@ export default function SignupPage() {
             </div>
           <CardTitle className="text-2xl font-bold tracking-tight">Create an Account</CardTitle>
           <CardDescription>
-            Enter your details to get started with K-Sight
+            Enter your details to get started with K-Insight
           </CardDescription>
         </CardHeader>
         <CardContent>

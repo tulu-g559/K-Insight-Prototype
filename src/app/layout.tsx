@@ -11,7 +11,7 @@ const fontInter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'K-Sight: AI-Powered Document Intelligence Hub',
+  title: 'K-Insight: AI-Powered Document Intelligence Hub',
   description: 'An AI-powered document management hub for enterprises.',
 };
 
