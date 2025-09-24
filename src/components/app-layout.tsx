@@ -47,7 +47,8 @@ export function AppLayout({children}: {children: React.ReactNode}) {
       <Sidebar>
         <SidebarHeader>
           <div className="flex items-center gap-2 p-2">
-            <Eye className="size-8 text-primary" />
+            {/* <Eye className="size-8 text-primary" /> */}
+            <img src="/logo.png" alt="" className='h-8 w-10' />
             <div className="flex flex-col">
               <h2 className="text-xl font-semibold tracking-tight text-sidebar-foreground transition-colors hover:text-primary">
                 K-Insight
